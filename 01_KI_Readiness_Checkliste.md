@@ -10,3 +10,4 @@
 ### Hinweis: 
 - Beispiele für Datumsformate: YYYY.MM.YY ([[YYYY.MM.YY]]) oder YYYY-MM-DD
 - Es wird empfohlen, das Format YYYY.MM.YY zu verwenden, da es übersichtlicher ist und die Jahreszahl vor dem Monat listet.
+- Die Beispiele in Klammern verwenden im Allgemeinen das englische Format.
